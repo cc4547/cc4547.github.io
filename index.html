@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>许峻豪 (Junhao Xu) · AI Full-Stack, Automation & Cloud Security Portfolio</title>
+<style>
+  :root { --bg:#0b1120; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#3b82f6; --accent2:#10b981; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Inter",sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  .wrap { max-width:1040px; margin:0 auto; padding:36px 20px 72px; }
+  header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:20px; padding-bottom:28px; border-bottom:1px solid var(--border); }
+  .badge { display:inline-block; font-size:12px; padding:4px 10px; border-radius:99px; background:rgba(59,130,246,.15); color:#60a5fa; border:1px solid rgba(59,130,246,.35); margin-bottom:10px; }
+  h1 { font-size:32px; letter-spacing:.5px; }
+  .subtitle { color:var(--muted); margin-top:6px; max-width:640px; font-size:15px; }
+  .contact-box { display:flex; flex-direction:column; gap:6px; font-size:13px; color:#d1d5db; background:var(--card); border:1px solid var(--border); padding:14px 18px; border-radius:12px; }
+  .contact-box a { color:#60a5fa; text-decoration:none; }
+  .lang-btn { cursor:pointer; background:#1e293b; color:#e2e8f0; border:1px solid #334155; padding:6px 12px; border-radius:8px; font-size:12px; margin-top:6px; }
+  h2 { font-size:20px; margin:34px 0 14px; display:flex; align-items:center; gap:8px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; transition:border-color .2s; }
+  .card:hover { border-color:#3b82f6; }
+  .card h3 { font-size:16px; margin-bottom:8px; color:#fff; }
+  .card p { font-size:13.5px; color:var(--muted); margin-bottom:12px; }
+  .tags { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px; }
+  .tag { font-size:11.5px; padding:2px 8px; border-radius:6px; background:#1e293b; color:#93c5fd; border:1px solid #334155; }
+  .demo-panel { background:#020617; border:1px solid #1e293b; border-radius:10px; padding:14px; margin-top:10px; }
+  .btn-row { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:10px; }
+  .btn { cursor:pointer; font-size:12px; padding:6px 12px; border-radius:7px; border:1px solid #334155; background:#1e293b; color:#e2e8f0; transition:.15s; }
+  .btn.active, .btn:hover { background:#2563eb; border-color:#3b82f6; color:#fff; }
+  /* Demo 1: Agent UI preview themes */
+  .ui-preview { border-radius:10px; padding:14px; transition:all .25s ease; }
+  .theme-cyber { background:linear-gradient(135deg,#0f172a,#1e1b4b); border:1px solid #6366f1; box-shadow:0 0 18px rgba(99,102,241,.25); color:#e0e7ff; }
+  .theme-wuxia { background:linear-gradient(135deg,#1c1917,#292524); border:1px solid #d97706; color:#fef3c7; font-family:Georgia,serif; }
+  .theme-glass { background:linear-gradient(135deg,#0f2027,#203a43,#2c5364); border:1px solid #38bdf8; color:#f0f9ff; }
+  .stat-bar { height:7px; background:rgba(255,255,255,.15); border-radius:99px; overflow:hidden; margin:4px 0 8px; }
+  .stat-fill { height:100%; background:#38bdf8; transition:width .3s; }
+  /* Demo 2: Cloud Sec Audit table */
+  .audit-row { display:flex; justify-content:space-between; align-items:center; padding:6px 8px; border-bottom:1px solid #1e293b; font-size:12.5px; }
+  .pass { color:#34d399; font-weight:600; }
+  .warn { color:#fbbf24; font-weight:600; }
+  .fail { color:#f87171; font-weight:600; }
+  /* Demo 3: RPA Log */
+  .log-box { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; color:#a7f3d0; min-height:92px; max-height:130px; overflow:auto; line-height:1.5; white-space:pre-line; }
+  footer { margin-top:42px; padding-top:20px; border-top:1px solid var(--border); font-size:12.5px; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="badge">Xidian University (Project 211) · B.S. CS · 8+ Years Production Engineering</div>
+      <h1>许峻豪 · Junhao Xu</h1>
+      <p class="subtitle" id="sub-text">AI 原生全栈工程师 · Python/RPA 流程自动化 · 多云安全配置核验专家。专注高确定性远程敏捷交付（3-7天闭环 MVP / 自动化管线 / 安全合规基线），支持纯异步与透明看板协作。</p>
+    </div>
+    <div class="contact-box">
+      <div>📧 Email: <a href="mailto:c454754043@gmail.com">c454754043@gmail.com</a></div>
+      <div>📱 Phone: <strong>19802021689</strong> &nbsp;|&nbsp; WeChat: <strong>unl0Ck</strong></div>
+      <div>💻 GitHub: <a href="https://github.com/cc4547" target="_blank">github.com/cc4547</a></div>
+      <div>🌍 Mode: 100% Remote / Async-First (UTC+8)</div>
+      <button class="lang-btn" onclick="toggleLang()">Switch to English / 切换中英</button>
+    </div>
+  </header>
+
+  <h2>⚡ Interactive Live Demos（在线可交互交付样板）</h2>
+  <div class="grid">
+    <!-- Demo 1 -->
+    <div class="card">
+      <h3>1. AI 互动叙事界面动态美化 Agent（Live Demo）</h3>
+      <p>演示 Agent 读取剧情设定后，实时生成零破版响应主题皮肤、状态栏组件，并支持局部样式无损切换与回滚。</p>
+      <div class="tags"><span class="tag">LLM Agent</span><span class="tag">HTML/CSS Isolation</span><span class="tag">TypeScript</span></div>
+      <div class="demo-panel">
+        <div class="btn-row">
+          <button class="btn active" onclick="setTheme('cyber',this)">赛博霓虹</button>
+          <button class="btn" onclick="setTheme('wuxia',this)">古风江湖</button>
+          <button class="btn" onclick="setTheme('glass',this)">极简毛玻璃</button>
+          <button class="btn" onclick="boostAffinity()">模拟剧情+15好感</button>
+        </div>
+        <div id="agent-ui" class="ui-preview theme-cyber">
+          <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px;">
+            <strong id="scene-title">【赛博夜城 · 第4幕】</strong>
+            <span id="aff-label">羁绊值: 72/100</span>
+          </div>
+          <div class="stat-bar"><div id="aff-bar" class="stat-fill" style="width:72%"></div></div>
+          <div style="font-size:12px;opacity:.9;" id="scene-line">“系统已锁定局部状态栏组件树，切换皮肤或动态变更剧情数值均不会破坏布局。”</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Demo 2 -->
+    <div class="card">
+      <h3>2. 多云安全配置核验与基线质控面板（脱敏 Demo）</h3>
+      <p>将 AWS / GCP / K8s 安全基线（IAM最小权限、网络隔离、存储加密、审计日志）脚本化自动核验与证据链留存。</p>
+      <div class="tags"><span class="tag">Cloud Security</span><span class="tag">AWS / GCP / K8s</span><span class="tag">Terraform IaC</span></div>
+      <div class="demo-panel">
+        <div class="btn-row">
+          <button class="btn active" onclick="runAudit('aws',this)">核验 AWS 生产域</button>
+          <button class="btn" onclick="runAudit('k8s',this)">核验 K8s 集群</button>
+        </div>
+        <div id="audit-list">
+          <div class="audit-row"><span>IAM MFA & 最小权限策略</span><span class="pass">PASS (100%)</span></div>
+          <div class="audit-row"><span>S3 公网暴露与 KMS 静态加密</span><span class="pass">PASS (42/42)</span></div>
+          <div class="audit-row"><span>安全组 0.0.0.0/0 高危端口收敛</span><span class="warn">WARN (1 项待复核)</span></div>
+          <div class="audit-row"><span>CloudTrail 全区不可篡改日志</span><span class="pass">PASS</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Demo 3 -->
+    <div class="card">
+      <h3>3. 财务 ERP / 跨境电商 RPA 容错流水线模拟器</h3>
+      <p>演示桌面/网页 RPA 控件抗漂移定位、意外弹窗自愈捕获与断点续跑闭环（99.2% 无人值守跑通率）。</p>
+      <div class="tags"><span class="tag">Python RPA</span><span class="tag">Playwright</span><span class="tag">Dify / n8n</span></div>
+      <div class="demo-panel">
+        <div class="btn-row">
+          <button class="btn active" onclick="runRpaSim()">▶ 运行容错自愈模拟</button>
+        </div>
+        <div id="rpa-log" class="log-box">[Ready] 点击上方按钮模拟执行「金蝶财务凭证自动核对 + 弹窗自愈」流程...</div>
+      </div>
+    </div>
+  </div>
+
+  <h2>🛠️ Core Engineering Stack（核心技术与交付范围）</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Full-Stack & AI Agents</h3>
+      <p>React / Next.js / Vue3 / TypeScript · Python (FastAPI) / Golang (Go-zero, Kratos, gRPC) · Dify / n8n / LoRA SFT / Hybrid RAG · PostgreSQL / MySQL / Redis</p>
+    </div>
+    <div class="card">
+      <h3>Cloud Security & DevOps</h3>
+      <p>Multi-Cloud Security Posture Verification (AWS / GCP / Aliyun) · Kubernetes / Docker / Helm · Terraform IaC · CI/CD Guardrails & Automated QA (Playwright/Pytest)</p>
+    </div>
+  </div>
+
+  <footer>
+    <span>© 2026 Junhao Xu (许峻豪) · Xidian University (211)</span>
+    <span>Available for Remote Full-Time, Contract & Paid Pilot Projects</span>
+  </footer>
+</div>
+
+<script>
+let aff = 72;
+let isEn = false;
+function toggleLang() {
+  isEn = !isEn;
+  document.getElementById('sub-text').innerText = isEn
+    ? 'AI-Native Full-Stack, Python/RPA Automation & Multi-Cloud Security Engineer (Xidian Univ. B.S. CS, 8+ Yrs). Shipping production MVPs, LLM Agents, and automated security/data pipelines with async-first discipline.'
+    : 'AI 原生全栈工程师 · Python/RPA 流程自动化 · 多云安全配置核验专家。专注高确定性远程敏捷交付（3-7天闭环 MVP / 自动化管线 / 安全合规基线），支持纯异步与透明看板协作。';
+}
+function setTheme(t, btn) {
+  const el = document.getElementById('agent-ui');
+  el.className = 'ui-preview theme-' + t;
+  btn.parentElement.querySelectorAll('.btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const map = {
+    cyber: ['【赛博夜城 · 第4幕】', '“系统已锁定局部状态栏组件树，切换皮肤或动态变更剧情数值均不会破坏布局。”'],
+    wuxia: ['【长安雪夜 · 剑意篇】', '“心法内力流转无碍，界面如宣纸墨韵自适应双端屏宽。”'],
+    glass: ['【星际观测站 · 透明态】', '“采用 CSS 变量令牌与沙箱隔离，支持创作者多轮对话精准微调局部元素。”']
+  };
+  document.getElementById('scene-title').innerText = map[t][0];
+  document.getElementById('scene-line').innerText = map[t][1];
+}
+function boostAffinity() {
+  aff = aff >= 100 ? 45 : Math.min(100, aff + 15);
+  document.getElementById('aff-label').innerText = '羁绊值: ' + aff + '/100';
+  document.getElementById('aff-bar').style.width = aff + '%';
+}
+function runAudit(env, btn) {
+  btn.parentElement.querySelectorAll('.btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const rows = env === 'aws' ? [
+    ['IAM MFA & 最小权限策略', 'pass', 'PASS (100%)'],
+    ['S3 公网暴露与 KMS 静态加密', 'pass', 'PASS (42/42)'],
+    ['安全组 0.0.0.0/0 高危端口收敛', 'warn', 'WARN (1 项待复核)'],
+    ['CloudTrail 全区不可篡改日志', 'pass', 'PASS']
+  ] : [
+    ['Pod Security Admission (Restricted)', 'pass', 'PASS (18/18 NS)'],
+    ['RBAC ClusterAdmin 权限收敛', 'pass', 'PASS'],
+    ['镜像漏洞扫描准入 Webhook', 'pass', 'PASS (Zero Critical)'],
+    ['NetworkPolicy 命名空间默认拒绝', 'warn', 'WARN (Staging待启)']
+  ];
+  document.getElementById('audit-list').innerHTML = rows.map(r =>
+    `<div class="audit-row"><span>${r[0]}</span><span class="${r[1]}">${r[2]}</span></div>`
+  ).join('');
+}
+function runRpaSim() {
+  const box = document.getElementById('rpa-log');
+  const steps = [
+    '[00:00.1] 启动子流程 #04: 金蝶云星空凭证自动核验',
+    '[00:00.6] UIA 定位控件树 -> 匹配度 99.8%',
+    '[00:01.2] ⚠️ 捕获意外系统升级弹窗 -> 自动触发安全关闭与截图留证',
+    '[00:01.8] 断点续跑校验 128 条分录 -> 全部核对无误',
+    '[00:02.4] ✅ 流程闭环完成，结构化日报已推飞书群 (耗时 2.4s)'
+  ];
+  box.innerText = '';
+  steps.forEach((s, i) => setTimeout(() => { box.innerText += (i ? '\n' : '') + s; }, i * 420));
+}
+</script>
+</body>
+</html>
